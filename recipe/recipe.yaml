@@ -1,5 +1,5 @@
 context:
-  version: "1.19.1"
+  version: "1.20.0"
 
 package:
   name: gleam
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/gleam-lang/gleam/archive/v${{ version }}.tar.gz
-  sha256: 5a717b4013d5599d73a99b3a1a4bb9168e62bfc18afff2f5bbab43244f860df0
+  sha256: cf0478f158bf724638497f04bc1fe533793f67b7c799d9f39f683263b4b91a39
 
 build:
   number: 0
